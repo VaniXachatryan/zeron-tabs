@@ -1,0 +1,8 @@
+{
+  "author": "VaniXachatryan",
+  "description": "Zeron with browser-like tabs. Any chat that has no tab yet opens in its own new tab at the end of the top strip, wherever it is opened from - a sidebar click, the search palette, the archive, a link, a plugin. A chat that already has a tab switches to it. A lone single-chat tab is no longer replaced by the next chat and lone tabs are no longer collapsed into one, so tabs simply accumulate (no cap, no setting). Splits work as before, and Cmd+W on a split pane pulls its chat out into its own tab at the end of the strip while focus stays on its neighbour (on a one-chat tab Cmd+W still closes it). Extra: a /compact reply (the agent's raw JSON with the summary and the context window) is shown in the chat as a collapsed card (essence and context window, before -> after) with a \"Show the full summary\" button. Changes screens/shell/{split,init,sidebar}.luau and ds/{transcript,compact_result}.luau; everything else is inherited from Zeron.",
+  "id": "zeron-tabs",
+  "name": "Zeron Tabs",
+  "version": "1.5.0",
+  "zeron_version": "0.3.39"
+}
